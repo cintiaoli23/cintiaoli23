@@ -39,12 +39,12 @@ Google Cybersecurity Professional Certificate
 
 * Background
 
-
-🇧🇷 Brazilian
+Brazilian
 Multilingual: Portuguese (native), English(intermediate), Spanish, German (in progress)
 BSc in Civil Engineering, BSc in Systems Analysis and Development
 
 
-📫 Let's connect
-
-LinkedIn · Email
+* Let's connect
+  
+LinkedIn:www.linkedin.com/in/cintia-oliveira1
+Email: cintiaraujo0712@gmail.com
